@@ -1,0 +1,25 @@
+body{
+    background: rgb(247,255,250);
+}
+.allpost{
+
+    padding: 5px;
+    width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.post{
+    font-family: "comfortaa";
+    border: 1px red solid;
+    background: white;
+    border-radius: 10px;
+    padding: 5px;
+    box-shadow: 0px 0px 4px rgba(0,0,0,0.5);
+}
+.viewpostbutton
+{
+    background-image: linear-gradient(to right,rgb(243, 148, 243));
+    color:white;
+}
